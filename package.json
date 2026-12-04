@@ -1,0 +1,35 @@
+{
+  "name": "html-demo-skill",
+  "version": "1.0.0",
+  "description": "Public installer for the HTML Demo coding-agent skill",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "html-demo-skill": "bin/install.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "agent-skill",
+    "codex",
+    "html-demo",
+    "skill",
+    "bun"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirzaf/html-demo.git"
+  },
+  "homepage": "https://github.com/nirzaf/html-demo#readme",
+  "bugs": {
+    "url": "https://github.com/nirzaf/html-demo/issues"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}
